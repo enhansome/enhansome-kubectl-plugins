@@ -19,7 +19,7 @@
             "open_issues": 16,
             "owner": "corneliusweig",
             "repo": "rakkess",
-            "stars": 1404,
+            "stars": 1405,
             "topics": [
               "authorization",
               "k8s",
@@ -49,7 +49,7 @@
             "open_issues": 16,
             "owner": "corneliusweig",
             "repo": "rakkess",
-            "stars": 1404,
+            "stars": 1405,
             "topics": [
               "authorization",
               "k8s",
@@ -915,7 +915,7 @@
             "open_issues": 21,
             "owner": "kvaps",
             "repo": "kubectl-node-shell",
-            "stars": 1834,
+            "stars": 1833,
             "topics": [
               "kubectl",
               "kubectl-enter",
@@ -944,7 +944,7 @@
             "open_issues": 21,
             "owner": "kvaps",
             "repo": "kubectl-node-shell",
-            "stars": 1834,
+            "stars": 1833,
             "topics": [
               "kubectl",
               "kubectl-enter",
@@ -1861,11 +1861,11 @@
             "id": 126163087,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-20T16:48:34Z",
+            "last_commit": "2026-11-22T01:03:05Z",
             "open_issues": 128,
             "owner": "int128",
             "repo": "kubelogin",
-            "stars": 2400,
+            "stars": 2399,
             "topics": [
               "golang",
               "kubectl",
@@ -1889,11 +1889,11 @@
             "id": 126163087,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-20T16:48:34Z",
+            "last_commit": "2026-11-22T01:03:05Z",
             "open_issues": 128,
             "owner": "int128",
             "repo": "kubelogin",
-            "stars": 2400,
+            "stars": 2399,
             "topics": [
               "golang",
               "kubectl",
@@ -2569,7 +2569,7 @@
             "open_issues": 41,
             "owner": "ahmetb",
             "repo": "kubectx",
-            "stars": 20123,
+            "stars": 20127,
             "topics": [
               "kubectl",
               "kubectl-plugins",
@@ -2595,7 +2595,7 @@
             "open_issues": 41,
             "owner": "ahmetb",
             "repo": "kubectx",
-            "stars": 20123,
+            "stars": 20127,
             "topics": [
               "kubectl",
               "kubectl-plugins",
@@ -5689,6 +5689,70 @@
           "first_seen": "2026-11-20T03:59:51.899Z"
         },
         {
+          "node_type": "item",
+          "title": "kubectl upgrade-check",
+          "description": "runtimez-com/kube-upgrade-check",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Find what breaks before you upgrade Kubernetes — removed APIs, config breakers, volume plugins, node skew and add-on compatibility, from your kubeconfig",
+            "homepage": "https://runtimez.io/kube-upgrade-check",
+            "id": 1354836898,
+            "language": "Go",
+            "license": "Apache-2.0",
+            "last_commit": "2026-11-14T02:48:06Z",
+            "open_issues": 0,
+            "owner": "runtimez-com",
+            "repo": "kube-upgrade-check",
+            "stars": 7,
+            "topics": [
+              "cli",
+              "deprecated-apis",
+              "devops",
+              "golang",
+              "k8s",
+              "kubectl-plugin",
+              "kubernetes",
+              "kubernetes-upgrade",
+              "platform-engineering",
+              "sre"
+            ]
+          },
+          "first_seen": "2026-11-22T03:13:16.062Z"
+        },
+        {
+          "node_type": "item",
+          "title": "kube-upgrade-check",
+          "description": "runtimez-com/kube-upgrade-check",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Find what breaks before you upgrade Kubernetes — removed APIs, config breakers, volume plugins, node skew and add-on compatibility, from your kubeconfig",
+            "homepage": "https://runtimez.io/kube-upgrade-check",
+            "id": 1354836898,
+            "language": "Go",
+            "license": "Apache-2.0",
+            "last_commit": "2026-11-14T02:48:06Z",
+            "open_issues": 0,
+            "owner": "runtimez-com",
+            "repo": "kube-upgrade-check",
+            "stars": 7,
+            "topics": [
+              "cli",
+              "deprecated-apis",
+              "devops",
+              "golang",
+              "k8s",
+              "kubectl-plugin",
+              "kubernetes",
+              "kubernetes-upgrade",
+              "platform-engineering",
+              "sre"
+            ]
+          },
+          "first_seen": "2026-11-22T03:13:16.062Z"
+        },
+        {
           "children": [
             {
               "node_type": "item",
@@ -5863,7 +5927,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-21T03:59:26.143Z",
+    "last_updated": "2026-11-22T03:13:16.062Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of kubectl plugins",
@@ -5871,8 +5935,8 @@
       "id": 207302304,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-11-20T03:17:44Z",
-      "open_issues": 4,
+      "last_commit": "2026-11-21T15:19:59Z",
+      "open_issues": 3,
       "owner": "ishantanu",
       "repo": "awesome-kubectl-plugins",
       "stars": 1010,
@@ -5883,7 +5947,7 @@
         "kubernetes"
       ]
     },
-    "original_repository_sha": "bc6f49f71d2f641e25e7cdb6012ba8c6f8fd59da",
+    "original_repository_sha": "76b50af5aa660968dae639d9ad74ed7ed7caedfd",
     "enhanced_repository": "enhansome/enhansome-kubectl-plugins",
     "enhanced_repository_description": null,
     "title": "awesome-kubectl-plugins with stars"
