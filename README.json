@@ -19,7 +19,7 @@
             "open_issues": 16,
             "owner": "corneliusweig",
             "repo": "rakkess",
-            "stars": 1405,
+            "stars": 1406,
             "topics": [
               "authorization",
               "k8s",
@@ -49,7 +49,7 @@
             "open_issues": 16,
             "owner": "corneliusweig",
             "repo": "rakkess",
-            "stars": 1405,
+            "stars": 1406,
             "topics": [
               "authorization",
               "k8s",
@@ -1651,7 +1651,7 @@
             "open_issues": 19,
             "owner": "ahmetb",
             "repo": "kubectl-tree",
-            "stars": 3450,
+            "stars": 3451,
             "topics": [
               "kubectl",
               "kubectl-plugin",
@@ -1676,7 +1676,7 @@
             "open_issues": 19,
             "owner": "ahmetb",
             "repo": "kubectl-tree",
-            "stars": 3450,
+            "stars": 3451,
             "topics": [
               "kubectl",
               "kubectl-plugin",
@@ -1865,7 +1865,7 @@
             "open_issues": 128,
             "owner": "int128",
             "repo": "kubelogin",
-            "stars": 2399,
+            "stars": 2400,
             "topics": [
               "golang",
               "kubectl",
@@ -1893,7 +1893,7 @@
             "open_issues": 128,
             "owner": "int128",
             "repo": "kubelogin",
-            "stars": 2399,
+            "stars": 2400,
             "topics": [
               "golang",
               "kubectl",
@@ -2569,7 +2569,7 @@
             "open_issues": 41,
             "owner": "ahmetb",
             "repo": "kubectx",
-            "stars": 20127,
+            "stars": 20128,
             "topics": [
               "kubectl",
               "kubectl-plugins",
@@ -2595,7 +2595,7 @@
             "open_issues": 41,
             "owner": "ahmetb",
             "repo": "kubectx",
-            "stars": 20127,
+            "stars": 20128,
             "topics": [
               "kubectl",
               "kubectl-plugins",
@@ -4967,7 +4967,7 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2025-03-06T14:02:34Z",
-            "open_issues": 59,
+            "open_issues": 60,
             "owner": "konveyor",
             "repo": "move2kube",
             "stars": 412,
@@ -4994,7 +4994,7 @@
             "language": "Go",
             "license": "Apache-2.0",
             "last_commit": "2025-03-06T14:02:34Z",
-            "open_issues": 59,
+            "open_issues": 60,
             "owner": "konveyor",
             "repo": "move2kube",
             "stars": 412,
@@ -5214,7 +5214,7 @@
             "id": 1007330172,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-13T00:54:08Z",
+            "last_commit": "2026-11-22T16:09:36Z",
             "open_issues": 0,
             "owner": "alikhil",
             "repo": "kubectl-find",
@@ -5241,7 +5241,7 @@
             "id": 1007330172,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-13T00:54:08Z",
+            "last_commit": "2026-11-22T16:09:36Z",
             "open_issues": 0,
             "owner": "alikhil",
             "repo": "kubectl-find",
@@ -5927,7 +5927,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T03:13:16.062Z",
+    "last_updated": "2026-11-23T03:43:51.238Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of kubectl plugins",
