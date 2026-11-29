@@ -1651,7 +1651,7 @@
             "open_issues": 18,
             "owner": "ahmetb",
             "repo": "kubectl-tree",
-            "stars": 3451,
+            "stars": 3450,
             "topics": [
               "kubectl",
               "kubectl-plugin",
@@ -1676,7 +1676,7 @@
             "open_issues": 18,
             "owner": "ahmetb",
             "repo": "kubectl-tree",
-            "stars": 3451,
+            "stars": 3450,
             "topics": [
               "kubectl",
               "kubectl-plugin",
@@ -1861,7 +1861,7 @@
             "id": 126163087,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T02:39:47Z",
+            "last_commit": "2026-11-29T02:44:48Z",
             "open_issues": 131,
             "owner": "int128",
             "repo": "kubelogin",
@@ -1889,7 +1889,7 @@
             "id": 126163087,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T02:39:47Z",
+            "last_commit": "2026-11-29T02:44:48Z",
             "open_issues": 131,
             "owner": "int128",
             "repo": "kubelogin",
@@ -2569,7 +2569,7 @@
             "open_issues": 42,
             "owner": "ahmetb",
             "repo": "kubectx",
-            "stars": 20159,
+            "stars": 20166,
             "topics": [
               "kubectl",
               "kubectl-plugins",
@@ -2595,7 +2595,7 @@
             "open_issues": 42,
             "owner": "ahmetb",
             "repo": "kubectx",
-            "stars": 20159,
+            "stars": 20166,
             "topics": [
               "kubectl",
               "kubectl-plugins",
@@ -5338,7 +5338,7 @@
             "open_issues": 1,
             "owner": "predatorray",
             "repo": "kubectl-tmux-exec",
-            "stars": 140,
+            "stars": 141,
             "topics": [
               "krew-plugin",
               "kubectl",
@@ -5365,7 +5365,7 @@
             "open_issues": 1,
             "owner": "predatorray",
             "repo": "kubectl-tmux-exec",
-            "stars": 140,
+            "stars": 141,
             "topics": [
               "krew-plugin",
               "kubectl",
@@ -5700,7 +5700,7 @@
             "id": 1354836898,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T04:02:43Z",
+            "last_commit": "2026-11-29T03:40:17Z",
             "open_issues": 0,
             "owner": "runtimez-com",
             "repo": "kube-upgrade-check",
@@ -5732,7 +5732,7 @@
             "id": 1354836898,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T04:02:43Z",
+            "last_commit": "2026-11-29T03:40:17Z",
             "open_issues": 0,
             "owner": "runtimez-com",
             "repo": "kube-upgrade-check",
@@ -5927,7 +5927,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:44:59.138Z",
+    "last_updated": "2026-11-29T03:45:45.222Z",
     "original_repository_info": {
       "archived": false,
       "description": "Curated list of kubectl plugins",
